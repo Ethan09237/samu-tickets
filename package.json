@@ -1,0 +1,8 @@
+{
+  "name": "samu-tickets-nolyarp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Système de tickets du SAMU NolyaRP — Netlify Functions et Blobs",
+  "engines": { "node": ">=18" },
+  "dependencies": { "@netlify/blobs": "^8.1.0" }
+}
